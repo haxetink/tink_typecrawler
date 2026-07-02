@@ -30,8 +30,7 @@ class EnumAbstractGen extends Gen {
 #end
 
 
-@:enum
-abstract EnumAbstract(String) {
+enum abstract EnumAbstract(String) {
   var A = 'a';
   var B = 'b';
   var C = 'c';
