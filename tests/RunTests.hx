@@ -8,6 +8,7 @@ class RunTests {
     
     Runner.run(TestBatch.make([
       new cases.EnumAbstractTest(),
+      new cases.FieldDocTest(),
     ])).handle(Runner.exit);
   }
   

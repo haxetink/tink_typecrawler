@@ -24,16 +24,19 @@ class FieldInfo {
 
   public var optional(default, null):Bool;
   public var meta(default, null):Metadata;
+  /** The field's documentation, if it has any. **/
+  public var doc(default, null):Null<String>;
 
   var gen:Generator.GenType;
 
   public function as(type:Type):Expr
     return gen(type, pos);
 
-  public function new(o, gen, optional, meta, ?access) {
+  public function new(o:{ var name(default, never):String; var pos(default, never):Position; var type(default, never):Type; @:optional var doc(default, never):Null<String>; }, gen, optional, meta, ?access) {
     this.name = o.name;
     this.pos = o.pos;
     this.type = o.type;
+    this.doc = o.doc;
     this.gen = gen;
     this.optional = optional;
     this.meta = meta;
