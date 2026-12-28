@@ -8,8 +8,8 @@
 	"contributors": [
 		"back2dos"
 	],
-	"version": "0.7.0",
-	"releasenote": "Expose crawler to generator.",
+	"version": "0.8.0",
+	"releasenote": "FieldInfo.doc: the documentation of fields.",
 	"tags": [
 		"tink",
 		"macro"
